@@ -73,6 +73,42 @@ I enjoy learning by **building real projects**, solving problems, experimenting 
 * Chrome DevTools
 
 ---
+🚀 No. 1 Featured Project
+
+🎓 TutorLagbe – Find Your Perfect Tutor
+
+A modern full-stack educational marketplace that connects students with qualified tutors. Built with Next.js, Express.js, and MongoDB, TutorLagbe simplifies tutor discovery, tuition management, student applications, and subscription-based services through a seamless digital experience.
+
+🛠️ Tech Used
+
+Next.js React TypeScript Tailwind CSS shadcn/ui Express.js MongoDB Better Auth Stripe ImgBB Vercel
+
+✨ Highlights
+
+🎓 Interactive tutor and tuition marketplace
+🔐 Secure authentication and role-based authorization
+👨‍🏫 Dedicated Student, Tutor, and Admin dashboards
+📚 Tuition listing and management system
+🔍 Advanced search, filtering, and pagination
+📝 Student application and applicant management
+💳 Subscription plans and payment integration
+🖼️ Cloud-based image uploading with ImgBB
+🛡️ Admin approval and moderation system
+📊 Dashboard analytics and payment history
+📱 Fully responsive and modern UI/UX
+⚡ RESTful API and scalable backend architecture
+🚀 Full-stack deployment on Vercel
+
+
+🔗 Project Links
+
+🌐 Live Demo: https://tutorlagbe-client.vercel.app/
+💻 Frontend Repository: https://github.com/mayeendu/tutorlagbe-client
+⚙️ Backend Repository: https://github.com/mayeendu/tutorlagbe-server
+🔌 Backend API: https://tutor-lagbe-kappa.vercel.app/
+
+-------
+
 # 🚀 No 1 Featured Projects
 
 ## 💪 বাজার দর - প্রয়োজনীয় পন্যের সমাসার
